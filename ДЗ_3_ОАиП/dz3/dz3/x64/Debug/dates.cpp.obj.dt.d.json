@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\проги\\дз_3_оаип\\dz3\\dz3\\dates.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "d:\\проги\\дз_3_оаип\\dz3\\dz3\\dates.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
